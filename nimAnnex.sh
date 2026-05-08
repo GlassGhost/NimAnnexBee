@@ -105,9 +105,7 @@ import annexb/iso646 as iso646; export iso646
 import annexb/limits as limits; export limits
 import annexb/locale as locale; export locale
 import annexb/math as math; export math
-import annexb/setjmp as setjmp; export setjmp
 import annexb/signal as signal; export signal
-import annexb/stdarg as stdarg; export stdarg
 import annexb/stdbool as stdbool; export stdbool
 import annexb/stddef as stddef; export stddef
 import annexb/stdint as stdint; export stdint
@@ -118,5 +116,10 @@ import annexb/time as `time`; export `time`
 import annexb/wchar as wchar; export wchar
 import annexb/wctype as wctype; export wctype
 EOF
+
+# removed parts of langauge that aren't explici libraries functions or named types
+# import annexb/setjmp as setjmp; export setjmp
+# import annexb/stdarg as stdarg; export stdarg
+
 
 echo "Done! You can now use 'import annexb' and call 'annexb.stdlib.malloc()'."
