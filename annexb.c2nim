@@ -1,0 +1,10 @@
+#def __attribute__(x)
+#def __restrict
+#def __inline
+#def __extension__
+#def __const const
+#def __BEGIN_DECLS
+#def __END_DECLS
+#def __THROW
+#def __nonnull(x)
+#def __wur
